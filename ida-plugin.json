@@ -1,0 +1,35 @@
+{
+    "IDAMetadataDescriptorVersion": 1,
+    "plugin": {
+        "name": "array-helper",
+        "version": "1.0.0",
+        "entryPoint": "array_helpers.py",
+        "description": "Simplify array resizing in IDA Pro with hotkey shortcuts",
+        "license": "MIT",
+        "urls": {
+            "repository": "https://github.com/milankovo/array-helper"
+        },
+        "authors": [
+            {
+                "name": "Milankovo",
+                "email": "array-helper@noreply.github.com"
+            }
+        ],
+        "idaVersions": ">=9.0",
+        "platforms": [
+            "windows-x86_64",
+            "linux-x86_64",
+            "macos-x86_64",
+            "macos-aarch64"
+        ],
+        "categories": [
+            "api-scripting-and-automation",
+            "ui-ux-and-visualization"
+        ],
+        "keywords": [
+            "array",
+            "sizing",
+            "utility"
+        ]
+    }
+}
