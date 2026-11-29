@@ -6,6 +6,8 @@ License: MIT
 """
 
 import logging
+from typing import ClassVar
+
 import idaapi
 
 logger = logging.getLogger("array_helper")
@@ -313,7 +315,7 @@ class ArrayHelper(idaapi.plugin_t):
     wanted_name = "array_helper"
     wanted_hotkey = ""
 
-    actions = [
+    actions: ClassVar[tuple[idaapi.action_desc_t, ...]] = (
         # Plain "8": on a Czech keyboard the layout consumes Shift to produce
         # the digit, so IDA sees the * of Shift+8 as an unmodified 8.
         idaapi.action_desc_t(
@@ -346,7 +348,7 @@ class ArrayHelper(idaapi.plugin_t):
             resize_action_handler_t(-10),
             "shift-Numpad-",
         ),
-    ]
+    )
 
     def init(self):
         addon = idaapi.addon_info_t()
